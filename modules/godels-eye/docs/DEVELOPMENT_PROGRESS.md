@@ -12,3 +12,6 @@ Preserves v0.01 shell and navigation. Adds typed fixture entities, selectable gl
 - Source token selection linked to existing entity IDs and inspector; hover highlights matching occurrences.
 - Manual context/application/conclusion diagrams for three fixtures, explicitly unverified.
 - Existing canvas and navigation retained. No new dependencies. No Lean execution yet.
+
+## v0.05 — Lean Bridge (initial)
+Preserves v0.04. Local read-only HTTP bridge invokes Lake for version and a fixed Mathlib proof. Flowfeel Lab exposes actual compiler output, including trace_state and #print axioms. No general extraction, semantic dependency graph, or automatic card import yet. Requires existing Mathlib project and copying scripts/GodelsEyeBridge.lean to its root. Run node scripts/lean-bridge.mjs "PATH_TO_MATHLIB_PROJECT" from Vite project. No Lean installed in build environment; end-to-end validation pending.
