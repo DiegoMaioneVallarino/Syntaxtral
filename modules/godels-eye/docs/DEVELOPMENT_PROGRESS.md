@@ -55,3 +55,6 @@ Four independent fixture projections (entity kind, operation skeleton, local var
 
 ## v0.18 — Plegar
 Reversible graph projection for fixture fragments; preserves boundary edges and original graph. Engine tests passed; browser and full build pending.
+
+## v0.19 — Structural Unification
+Restricted ordered addition inequality anti-unification, paired substitutions, source-specific syntactic equalities and contextual candidate preview. No proof synthesis, formal typing, persistence or browser validation.
