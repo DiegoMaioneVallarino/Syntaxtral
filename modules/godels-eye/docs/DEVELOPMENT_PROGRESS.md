@@ -151,3 +151,6 @@ Experimental standalone syntax parser, scoped binder indices, declared type tree
 
 ## v0.50 — Proof State Model
 Manual local contexts and goal snapshots, experimental expression parsing, documentary A/B differences, validated JSON reconstruction. No Lean extraction, scope resolution across local declarations, type checking or inference validation. Session only.
+
+## v0.51 — Inference Representation
+Manual candidate transitions between validated documentary proof-state snapshots. Explicit input/output goal references, operation label, arguments, justification, derived delta, JSON reconstruction. No tactic execution or formal validation; session only.
