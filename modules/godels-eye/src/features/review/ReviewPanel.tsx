@@ -1,0 +1,10 @@
+import {useState} from 'react'
+import type {Mission,Instrument} from '../missions/mission'
+import type {Finding} from '../missions/execution'
+import {reviewRecord} from './record'
+import type {Verdict} from './record'
+import {downloadText} from '../export/download'
+export function ReviewPanel({mission,instrument,finding,onTrace}:{mission:Mission;instrument:Instrument;finding:Finding;onTrace:(s:string)=>void}){
+ const [verdict,V]=useState<Verdict>('unclear'),[note,N]=useState(''),[records,R]=useState<ReturnType<typeof reviewRecord>[]>([]),[error,E]=useState('')
+ return <section className="review-panel"><label>REVISIÓN DOCUMENTADA</label><p>Evalúa si las fuentes respaldan el hallazgo descrito, no si un teorema es verdadero.</p><div className="execution-actions">{(['supported','unclear','rejected'] as const).map(v=><button key={v} aria-pressed={verdict===v} onClick={()=>V(v)}>{({supported:'Respaldado',unclear:'Inconcluso',rejected:'No respaldado'})[v]}</button>)}</div><textarea aria-label="Justificación de revisión" placeholder="Justificación y límites de la evidencia" value={note} onChange={e=>N(e.target.value)} maxLength={4000}/><button disabled={!note.trim()} onClick={()=>{try{const r=reviewRecord(mission,instrument,finding,verdict,note,new Date().toISOString());R(old=>[...old,r]);N('');E('');onTrace(`Revisión documentada ${mission.id} · ${finding.label} · ${verdict}`)}catch(e){E(String(e))}}}>Registrar revisión local</button>{error&&<p role="alert">{error}</p>}<small>Validez formal: no verificada · Novedad: no evaluada · Relevancia: no evaluada</small>{records.map((r,i)=><div key={i} className="review-record"><strong>{r.review.verdict}</strong><small>{r.createdAt}</small><p>{r.review.note}</p><button onClick={()=>downloadText('review-record.json',JSON.stringify(r,null,2),'application/json')}>Exportar constancia JSON</button></div>)}<small>Constancia local sin firma, identidad autenticada ni revisión independiente. Exporta antes de cambiar de hallazgo.</small></section>
+}

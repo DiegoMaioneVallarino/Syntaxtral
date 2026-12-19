@@ -97,3 +97,6 @@ Local publication board, immutable scope copies, withdrawal and independent adop
 
 ## v0.32 — Zones of Value
 Session-local latest evidence per mission, deduplicated lexical patterns, reversible interest overlay in Atlas, source snapshot matching. No formal scoring or persistent history. Engine tests and TSX syntax checked; full build/browser pending.
+
+## v0.33 Review & Certificates
+Local documented review records with source snapshots, rationale, verdict and JSON export. Formal validity remains not-verified; no signatures or independent reviewer identity. Records are mounted per finding and must be exported before navigating away. Existing interest labels remain independent. No new dependencies. Roadmap now follows experimental gates after v0.34.
