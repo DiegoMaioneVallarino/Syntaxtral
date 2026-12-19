@@ -163,3 +163,6 @@ Combines existing trace and dependency reports with exact declared environment a
 
 ## v0.54 — Reproducible Processing Pipeline
 Versioned constant projection from Lean evidence, exact prefix and lens, SHA-256 input/result/recipe identity, local replay with mismatch rejection. Session-only; no Lean execution, independent replication or formal validation. Synthetic tests: seven assertions.
+
+## v0.55 Math Explainer Bridge
+Integración documental de correspondencias v0.40 y paquetes Lean v0.53; exige coincidencia exacta de traza, reconstruye enlaces segmento-checkpoint y conserva segmentos sin anclaje. No verifica identidad del archivo audiovisual, no ejecuta Math Explainer ni Lean. Datos de sesión exportables; H1 pendiente.
