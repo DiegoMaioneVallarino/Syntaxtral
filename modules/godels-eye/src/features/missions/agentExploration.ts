@@ -1,0 +1,11 @@
+import {readScientificMission} from './scientificRegistry'
+import {draftRequest,recordCandidate} from './aiGateway'
+import type {Provider} from './aiGateway'
+export const roles=['abstract','compare','challenge','synthesize'] as const
+export type Role=typeof roles[number]
+export const prompts:Record<Role,string>={abstract:'Identify candidate invariants and abstractions.',compare:'Propose structural correspondences and their conditions.',challenge:'Seek counterexamples and missing assumptions.',synthesize:'Propose a bounded synthesis and verification plan.'}
+export function createExploration(raw:unknown,provider:Provider,model:string,plan:Role[],tokens:number){const mission=readScientificMission(raw);if(mission.status!=='open'||!Array.isArray(plan)||!plan.length||plan.length>4||new Set(plan).size!==plan.length||plan.some(r=>!roles.includes(r)))throw Error('Plan inválido');const request=draftRequest(provider,model,mission.question,JSON.stringify({scope:mission.scope,criterion:mission.criterion,budget:mission.budget}),tokens);return {schema:'godels-eye/agent-exploration/1' as const,mission,request,plan:[...plan],status:'running' as 'running'|'paused'|'cancelled'|'completed',steps:[] as {role:Role;candidate:ReturnType<typeof recordCandidate>}[],formalValidity:'not-verified' as const}}
+export type Exploration=ReturnType<typeof createExploration>
+export function nextRequest(run:Exploration){if(run.status!=='running'||run.steps.length>=run.plan.length)throw Error('No hay paso activo');const role=run.plan[run.steps.length];return draftRequest(run.request.provider,run.request.model,prompts[role]+'\n'+run.mission.question,run.request.context,run.request.maxTokens)}
+export function acceptResponse(run:Exploration,response:string):Exploration{const candidate=recordCandidate(nextRequest(run),response);const steps=[...run.steps,{role:run.plan[run.steps.length],candidate}];return {...run,steps,status:steps.length===run.plan.length?'completed':'running'}}
+export function control(run:Exploration,action:'pause'|'resume'|'cancel'):Exploration{if(action==='pause'&&run.status==='running')return {...run,status:'paused'};if(action==='resume'&&run.status==='paused')return {...run,status:'running'};if(action==='cancel'&&['running','paused'].includes(run.status))return {...run,status:'cancelled'};throw Error('Transición inválida')}

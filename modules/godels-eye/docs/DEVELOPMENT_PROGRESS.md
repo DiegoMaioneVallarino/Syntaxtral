@@ -196,3 +196,6 @@ Manual explanation candidates linked to an imported animation segmentation, base
 
 ## v0.65 — AI Provider Gateway
 Local request preparation for OpenAI, Anthropic and Gemini; explicit model, question, context and output token budget. Inspect and export request without credentials; manually import response text as unverified candidate. No network calls, API keys, automatic execution, cost estimates or formal validation. Existing navigation preserved. Provider compatibility pending live integration tests.
+
+## v0.66 Agent-Assisted Exploration
+Manual sequential role orchestration, explicit pause/resume/cancel, external response recording and JSON trace. No API calls, autonomous agents or verification. Session only.
