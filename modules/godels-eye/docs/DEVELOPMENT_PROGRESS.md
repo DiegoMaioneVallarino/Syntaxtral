@@ -190,3 +190,6 @@ Local draft linking open scientific mission, declared author, baseline snapshot 
 
 ## v0.63 — Correspondence Missions
 Local candidate packages with two distinct baseline sources, relation category, mapping, limits, declared author and mission snapshot. Import reconstructs sources and unverified status. Session only; no automatic discovery or Lean verification.
+
+## v0.64 — Explanation Missions
+Manual explanation candidates linked to an imported animation segmentation, baseline source, open scientific mission and declared researcher. Includes limitations and comprehension challenge. JSON export/import reconstructs candidate with unverified status and unmeasured learning. Session-only; no animation rendering, verification or learning evaluation.
