@@ -49,3 +49,6 @@ Isolated fixture laboratory reusing Sweep, Tension and Fit. Confirmed events tim
 
 ## v0.16 — Structural Alignment
 Restricted schematic token alignment with consistent bijective identifier renaming, repeated-symbol preservation, greedy one-to-one entity matching, visible bindings and unmatched entities in Acercar. Fixture-only; no Lean binder/type analysis, AST, graph isomorphism or formal equivalence. Browser validation pending.
+
+## v0.17 — Observation Instruments
+Four independent fixture projections (entity kind, operation skeleton, local variable repetition, reference dependencies), source IDs and paired selection in Acercar. Signature matches are not equivalences. No combined projections or Lean extraction. Browser validation pending.
