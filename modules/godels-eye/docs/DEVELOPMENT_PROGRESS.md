@@ -61,3 +61,6 @@ Restricted ordered addition inequality anti-unification, paired substitutions, s
 
 ## v0.20 — Mathematical Library Index
 Multi-file lexical indexing, source offsets, operator fingerprints, filters, pagination and opening declarations in Mesa. Session-only; no Lean verification or Mathlib corpus bundled.
+
+## v0.21 Mathematical Atlas
+SVG map of indexed declarations, regions by declaration kind, deterministic layout, selected lexical fingerprint links, pan/zoom and source opening. No formal dependency claims. Large-scale rendering and browser validation pending.
