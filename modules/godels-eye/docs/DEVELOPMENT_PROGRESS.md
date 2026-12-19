@@ -88,3 +88,6 @@ Structured session event log with timestamps, sequence, workspace, searchable/pa
 
 ## v0.29 — Formal Export
 - JSON package includes mission snapshot, run, reviews and explicit unverified status. Lean excerpt export preserves source text with a warning. Session timeline remains separately exportable; no standalone proof or certificate is generated.
+
+## v0.30 — Researcher Profiles
+Session-local explorer dashboard derived from queued mission snapshots and actual event log. Unique declaration/file counts, planned instrument usage, activity distribution, recent trace and navigation. No authentication, durable profile, verified contributions, XP or ranking. Header profile entry is provisional. Pure statistics tests and TSX syntax checked; full build/browser pending.
