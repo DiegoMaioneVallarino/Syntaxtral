@@ -82,3 +82,6 @@ Local deterministic instrument runner; pause/cancel between steps, progress, can
 
 ## v0.27 — Discovery Inspector
 Paginated candidate findings, evidence recovery from mission snapshots, original source preview and reversible human interest classification with trace. Review state is session-only and resets on rerun/unmount; no formal verification or cross-mission comparison. Pure engine tests and TSX syntax checked; full build/browser pending.
+
+## v0.28 — Research Timeline
+Structured session event log with timestamps, sequence, workspace, searchable/paginated timeline and JSON export. Mission start/pause/resume/cancel and review trace; Mesa reset preserves log. No state replay, durable storage or complete run snapshots. Existing run unmount limitation remains. Full browser/build pending.
