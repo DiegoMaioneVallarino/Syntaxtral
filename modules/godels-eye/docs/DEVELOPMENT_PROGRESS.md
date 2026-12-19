@@ -193,3 +193,6 @@ Local candidate packages with two distinct baseline sources, relation category, 
 
 ## v0.64 — Explanation Missions
 Manual explanation candidates linked to an imported animation segmentation, baseline source, open scientific mission and declared researcher. Includes limitations and comprehension challenge. JSON export/import reconstructs candidate with unverified status and unmeasured learning. Session-only; no animation rendering, verification or learning evaluation.
+
+## v0.65 — AI Provider Gateway
+Local request preparation for OpenAI, Anthropic and Gemini; explicit model, question, context and output token budget. Inspect and export request without credentials; manually import response text as unverified candidate. No network calls, API keys, automatic execution, cost estimates or formal validation. Existing navigation preserved. Provider compatibility pending live integration tests.
