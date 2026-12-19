@@ -124,3 +124,6 @@ Importación de segmentación y traza exactas, selección múltiple de checkpoin
 
 ## v0.41 — Synchronized Proof Explorer
 Read-only import of v0.40 correspondence snapshots with source matching and anchor validation. Timeline seeks optional local video and exposes associated checkpoints; reverse navigation lists every matching segment. Half-open intervals, gaps remain unannotated. Video duration tolerance 0.25s, identity not authenticated. Session only; no formal verification or H1 measurement. Existing corpus panel extended.
+
+## v0.42 Independent Annotation
+Exportación de fuente sin anclajes, anotaciones locales por identificador declarado y comparación de dos observadores sobre fuente idéntica. Acuerdo descriptivo sobre pares completos; faltantes separados. No autentica independencia ni valida H1. Exportar antes de salir.
