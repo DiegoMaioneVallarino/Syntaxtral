@@ -42,3 +42,7 @@ Branch-local repair preview reuses Fit with removed hypotheses excluded. Missing
 
 ## v0.14 — Flowfeel User Lab
 Isolated fixture laboratory reusing Sweep, Tension and Fit. Confirmed events timestamped relative to session start; selectable event history and JSON export. Reset remounts the instrument. No pointer replay, parameter calibration, browser benchmarks or user study yet. Branching remains in Mesa. No formal verification implied.
+
+## v0.15 — Acercar
+- Spatial proximity of nonoverlapping cards, pair illumination, typed textual fixture matches and explicit visual alignment.
+- No formal equivalence, semantic unification or magnetic physics. Browser validation pending.
