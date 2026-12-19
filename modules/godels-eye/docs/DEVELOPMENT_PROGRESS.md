@@ -30,3 +30,6 @@ Extends Tensar with a directed fixture graph, individual occurrence nodes, cycle
 
 ## v0.10 — Desprender
 Experimental fixture-only detachment preview. Release beyond 95 SVG units or use Delete on a focused hypothesis. Reachability is structural, not a formal failure. Restore resets the preview; original source and graph are unchanged. Persistent branches and Lean checking remain pending.
+
+## v0.11 — Bifurcar
+Local persistent fixture branches, parent references, original source snapshots, cumulative structural impact and side-by-side comparison. No Lean mutation or verification. Browser testing pending.
