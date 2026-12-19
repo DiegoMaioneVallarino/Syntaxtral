@@ -115,3 +115,6 @@ Experimental trace_state checkpoints, local JSON diagnostics runner, source-matc
 
 ## v0.38 — Proof Dependency Extraction
 Experimental Lean command reads direct constants from declaration type and value; report importer checks exact source identity. No transitive closure, local hypothesis usage, or authenticated verification. Lean execution pending.
+
+## v0.39 — Animation Segmentation
+Manual time intervals with four provisional annotation categories, before/after descriptions, local video reference, selectable timeline, source/revision-scoped session state and JSON roundtrip. Rejects overlaps, duplicate IDs and invalid bounds. No automatic segmentation, actual Math Explainer integration, verified source identity or H1 measurement. Existing corpus inspector extended. Next: manual correspondence workspace.
