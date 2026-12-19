@@ -1,0 +1,2 @@
+# v0.02 — Mathematical Visual Grammar
+Preserves v0.01 shell and navigation. Adds typed fixture entities, selectable glyphs, contextual inspector, six entity types, four epistemic state previews and relation legend in Flowfeel Lab. No Lean integration or formal verification. No new dependencies. Relation examples are illustrative. Browser and full TypeScript build not validated in this environment.
