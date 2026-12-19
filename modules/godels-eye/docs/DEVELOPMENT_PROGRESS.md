@@ -157,3 +157,6 @@ Manual candidate transitions between validated documentary proof-state snapshots
 
 ## v0.52 — Typed Dependency Hypergraph
 Experimental goal vertices and declared transition hyperedges; exact snapshot deduplication, conjunctive reachability simulation, validated JSON reconstruction. No logical dependency extraction or formal verification. Session only.
+
+## v0.53 — Lean Intelligence Adapter
+Combines existing trace and dependency reports with exact declared environment and source hash checks. Preserves original evidence, distinguishes type/value constants, reconstructs derived fields on import. Session only; no Lean execution or authenticated provenance. Six synthetic assertions and strict engine compilation passed; full Vite/browser/Lean tests pending.
