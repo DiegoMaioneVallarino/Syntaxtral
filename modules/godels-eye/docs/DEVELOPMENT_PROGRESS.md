@@ -178,3 +178,6 @@ Local versioned Mesa snapshot: fragments, camera, positions, selection, groups a
 
 ## v0.59 Contribution Ledger
 Local declared contributions, author snapshot, reference, persistent merge with duplicate/conflict checks. No authentication or formal verification.
+
+## v0.60 — Community Synchronization
+Intercambio documental versionado de registros completos, previsualización de novedades y duplicados, rechazo de conflictos, confirmación explícita y relectura antes de incorporar. Conserva autores declarados y no eleva confianza. Actualización de vista ante cambios de almacenamiento en otras pestañas. No hay servidor, autenticación, transacciones concurrentes ni sincronización de Mesa. Exportar puede revelar referencias y alias de terceros; revisar antes de compartir.
