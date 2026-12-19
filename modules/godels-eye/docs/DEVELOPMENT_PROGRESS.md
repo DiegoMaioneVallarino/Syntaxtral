@@ -27,3 +27,6 @@ Adds a per-card source/structure wipe with pointer capture, keyboard arrows/Home
 
 ## v0.09 — Dependency Fields
 Extends Tensar with a directed fixture graph, individual occurrence nodes, cycle-safe shortest-distance traversal, direct/full field modes and distinct dashed transitive illumination. Scope is intra-fragment only; no inferred cross-theorem links or formal extraction. Existing gesture and trail preserved.
+
+## v0.10 — Desprender
+Experimental fixture-only detachment preview. Release beyond 95 SVG units or use Delete on a focused hypothesis. Reachability is structural, not a formal failure. Restore resets the preview; original source and graph are unchanged. Persistent branches and Lean checking remain pending.

@@ -7,3 +7,6 @@ export function distances(edges:Edge[], root:string):Map<string,number>{
 export function fixtureEdges(ids:string[],lemma:string,goal:string,duplicate:boolean):Edge[]{
  return [...ids.flatMap(id=>Array.from({length:duplicate?2:1},(_,i)=>[{from:id,to:`${id}:use:${i}`},{from:`${id}:use:${i}`,to:lemma}]).flat()),{from:lemma,to:goal}]
 }
+
+// Structural reachability only; does not establish mathematical necessity.
+export function detachImpact(edges:Edge[],root:string){return distances(edges,root)}
