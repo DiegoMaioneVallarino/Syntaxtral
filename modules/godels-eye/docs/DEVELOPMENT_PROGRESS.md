@@ -64,3 +64,6 @@ Multi-file lexical indexing, source offsets, operator fingerprints, filters, pag
 
 ## v0.21 Mathematical Atlas
 SVG map of indexed declarations, regions by declaration kind, deterministic layout, selected lexical fingerprint links, pan/zoom and source opening. No formal dependency claims. Large-scale rendering and browser validation pending.
+
+## v0.22 — Semantic Projections
+Four atlas projections: declaration kind, lexical fingerprint, source file and directory-based suggested area. Stable declaration IDs and selected entry across projection changes; CSS point transitions with reduced-motion support. Region filter resets on projection change. Area classification is heuristic, links remain lexical and jump to target positions during point animation. Full browser/build validation pending.
