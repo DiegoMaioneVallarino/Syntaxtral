@@ -127,3 +127,6 @@ Read-only import of v0.40 correspondence snapshots with source matching and anch
 
 ## v0.42 Independent Annotation
 Exportación de fuente sin anclajes, anotaciones locales por identificador declarado y comparación de dos observadores sobre fuente idéntica. Acuerdo descriptivo sobre pares completos; faltantes separados. No autentica independencia ni valida H1. Exportar antes de salir.
+
+## v0.43 — Preliminary Structural Comparison
+- Pairwise direct constant comparison, Jaccard, corpus frequency, reversible explicit exclusions and JSON export. No structural equivalence or H3 claim. Lean/browser validation pending.
