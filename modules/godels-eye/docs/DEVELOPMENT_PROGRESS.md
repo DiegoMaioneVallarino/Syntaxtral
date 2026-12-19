@@ -184,3 +184,6 @@ Intercambio documental versionado de registros completos, previsualización de n
 
 ## v0.61 — Scientific Mission Registry
 Local persistent registry, four mission families, explicit question/scope/criterion/budget, declared author, reversible archive, JSON exchange with conflict rejection. Separate from executable missions. No authentication, formal verification or remote sync. Existing navigation retained.
+
+## v0.62 — Formalization Missions
+Local draft linking open scientific mission, declared author, baseline snapshot and editable Lean candidate. JSON inspection and Lean export; no execution, equivalence check or persistence of drafts.
