@@ -91,3 +91,6 @@ Structured session event log with timestamps, sequence, workspace, searchable/pa
 
 ## v0.30 — Researcher Profiles
 Session-local explorer dashboard derived from queued mission snapshots and actual event log. Unique declaration/file counts, planned instrument usage, activity distribution, recent trace and navigation. No authentication, durable profile, verified contributions, XP or ranking. Header profile entry is provisional. Pure statistics tests and TSX syntax checked; full build/browser pending.
+
+## v0.31 — Public Missions
+Local publication board, immutable scope copies, withdrawal and independent adoption with provenance. No networking or persistence. Engine and TSX syntax tested; browser build pending.
