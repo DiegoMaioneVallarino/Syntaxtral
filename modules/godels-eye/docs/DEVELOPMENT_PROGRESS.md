@@ -67,3 +67,12 @@ SVG map of indexed declarations, regions by declaration kind, deterministic layo
 
 ## v0.22 — Semantic Projections
 Four atlas projections: declaration kind, lexical fingerprint, source file and directory-based suggested area. Stable declaration IDs and selected entry across projection changes; CSS point transitions with reduced-motion support. Region filter resets on projection change. Area classification is heuristic, links remain lexical and jump to target positions during point animation. Full browser/build validation pending.
+
+## v0.23 — Macro Gestures
+Atlas freehand lasso, identity-based selection, isolation, lexical histogram, JSON export and batch opening (30 limit). Polygon engine tested; browser and full build pending.
+
+## v0.24 — Semantic Zoom
+Four scale-dependent representations: territory, points, names, selected source preview. Cursor-anchored wheel zoom, center-anchored buttons, double-click/focus selected point, full source in inspector. Lasso remains available at territory scale. Thresholds provisional; no formal proof tree, pinch or viewport culling. Pure camera tests and TSX syntax checked; browser/build pending.
+
+## v0.25 — Visual Mission Builder
+Atlas selection or single declaration becomes a mission scope. Visual instrument cards configure an ordered plan; queued missions snapshot source and provenance. Local session only; no agent execution or formal verification. Scope illustration capped at 120 dots, full scope retained. Browser validation pending.
