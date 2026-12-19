@@ -118,3 +118,6 @@ Experimental Lean command reads direct constants from declaration type and value
 
 ## v0.39 — Animation Segmentation
 Manual time intervals with four provisional annotation categories, before/after descriptions, local video reference, selectable timeline, source/revision-scoped session state and JSON roundtrip. Rejects overlaps, duplicate IDs and invalid bounds. No automatic segmentation, actual Math Explainer integration, verified source identity or H1 measurement. Existing corpus inspector extended. Next: manual correspondence workspace.
+
+## v0.40 — Manual Correspondence Workspace
+Importación de segmentación y traza exactas, selección múltiple de checkpoints, cinco tipos de correspondencia, justificación, desvinculación y exportación de snapshots. Sin revisión independiente ni validación Lean; sesión local. Selección por tarjetas, no arrastre.
