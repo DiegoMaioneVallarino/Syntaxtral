@@ -175,3 +175,6 @@ Local pseudonymous UUID identity, alias editing, browser persistence, JSON backu
 
 ## v0.58 — Persistent Research Workspace
 Local versioned Mesa snapshot: fragments, camera, positions, selection, groups and research trail. Validates references on load and write. Invalid saved data blocks automatic overwrite. No mission, corpus panel, run or cross-device persistence. Browser testing pending.
+
+## v0.59 Contribution Ledger
+Local declared contributions, author snapshot, reference, persistent merge with duplicate/conflict checks. No authentication or formal verification.
