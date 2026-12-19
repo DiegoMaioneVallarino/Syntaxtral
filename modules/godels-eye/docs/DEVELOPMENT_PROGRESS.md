@@ -100,3 +100,6 @@ Session-local latest evidence per mission, deduplicated lexical patterns, revers
 
 ## v0.33 Review & Certificates
 Local documented review records with source snapshots, rationale, verdict and JSON export. Formal validity remains not-verified; no signatures or independent reviewer identity. Records are mounted per finding and must be exported before navigating away. Existing interest labels remain independent. No new dependencies. Roadmap now follows experimental gates after v0.34.
+
+## v0.34 — Researcher Progression
+Session activity milestones in existing Profile: mission scope, planned instrument diversity, trace and documented review event. UTC active days and logged areas. No XP, ranking, skill assessment or scientific certification. H1–H7 remain unevaluated. Next: v0.35 Proof Corpus Selection, experimental roadmap v0.35–0.124.
