@@ -46,3 +46,6 @@ Isolated fixture laboratory reusing Sweep, Tension and Fit. Confirmed events tim
 ## v0.15 — Acercar
 - Spatial proximity of nonoverlapping cards, pair illumination, typed textual fixture matches and explicit visual alignment.
 - No formal equivalence, semantic unification or magnetic physics. Browser validation pending.
+
+## v0.16 — Structural Alignment
+Restricted schematic token alignment with consistent bijective identifier renaming, repeated-symbol preservation, greedy one-to-one entity matching, visible bindings and unmatched entities in Acercar. Fixture-only; no Lean binder/type analysis, AST, graph isomorphism or formal equivalence. Browser validation pending.
