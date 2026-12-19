@@ -18,3 +18,6 @@ Preserves v0.04. Local read-only HTTP bridge invokes Lake for version and a fixe
 
 ## v0.06 — Proof Cartography
 Local .lean import (5 MB), provisional lexical declaration ranges, paginated source, selection, session-only review marks, and source-only fragments in Mesa. No semantic extraction or verification; range boundaries are approximate. Original file unchanged.
+
+## v0.07 — Barrer
+Adds a per-card source/structure wipe with pointer capture, keyboard arrows/Home/End, cancellation and committed gesture trail. Shared fixture entity IDs highlight in both directions. Existing imported fragments remain source-only; no invented semantic extraction. No new dependencies. Browser and full build not validated.
