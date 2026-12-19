@@ -33,3 +33,6 @@ Experimental fixture-only detachment preview. Release beyond 95 SVG units or use
 
 ## v0.11 — Bifurcar
 Local persistent fixture branches, parent references, original source snapshots, cumulative structural impact and side-by-side comparison. No Lean mutation or verification. Browser testing pending.
+
+## v0.12 — Encajar
+Fixture-only candidate matching, pointer drag preview, keyboard alternative, reversible placement and trace. Exact fixture goal comparison is not Lean unification; no formal verification or branch repair. Browser testing pending.
