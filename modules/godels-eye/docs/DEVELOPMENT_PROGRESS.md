@@ -52,3 +52,6 @@ Restricted schematic token alignment with consistent bijective identifier renami
 
 ## v0.17 — Observation Instruments
 Four independent fixture projections (entity kind, operation skeleton, local variable repetition, reference dependencies), source IDs and paired selection in Acercar. Signature matches are not equivalences. No combined projections or Lean extraction. Browser validation pending.
+
+## v0.18 — Plegar
+Reversible graph projection for fixture fragments; preserves boundary edges and original graph. Engine tests passed; browser and full build pending.
