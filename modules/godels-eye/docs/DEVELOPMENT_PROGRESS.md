@@ -172,3 +172,6 @@ Auditoría por caso de paquetes Lean, reproducción opcional y puente perceptivo
 
 ## v0.57 Researcher Identity Foundation
 Local pseudonymous UUID identity, alias editing, browser persistence, JSON backup and explicit replacement preview. Imports normalize assurance to local-self-declared. No authentication, attribution of prior events, server or cross-device synchronization. Existing navigation preserved.
+
+## v0.58 — Persistent Research Workspace
+Local versioned Mesa snapshot: fragments, camera, positions, selection, groups and research trail. Validates references on load and write. Invalid saved data blocks automatic overwrite. No mission, corpus panel, run or cross-device persistence. Browser testing pending.
