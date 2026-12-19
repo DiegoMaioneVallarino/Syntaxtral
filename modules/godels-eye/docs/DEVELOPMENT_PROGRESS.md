@@ -85,3 +85,6 @@ Paginated candidate findings, evidence recovery from mission snapshots, original
 
 ## v0.28 — Research Timeline
 Structured session event log with timestamps, sequence, workspace, searchable/paginated timeline and JSON export. Mission start/pause/resume/cancel and review trace; Mesa reset preserves log. No state replay, durable storage or complete run snapshots. Existing run unmount limitation remains. Full browser/build pending.
+
+## v0.29 — Formal Export
+- JSON package includes mission snapshot, run, reviews and explicit unverified status. Lean excerpt export preserves source text with a warning. Session timeline remains separately exportable; no standalone proof or certificate is generated.
