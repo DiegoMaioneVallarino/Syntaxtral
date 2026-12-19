@@ -169,3 +169,6 @@ Integración documental de correspondencias v0.40 y paquetes Lean v0.53; exige c
 
 ## v0.56 — Proof IR Validation Gate
 Auditoría por caso de paquetes Lean, reproducción opcional y puente perceptivo. Reconstruye evidencia, exige coincidencia exacta y conserva estados pendientes. No evalúa los 50 casos externos ni certifica validez formal. Datos de sesión, exportación JSON.
+
+## v0.57 Researcher Identity Foundation
+Local pseudonymous UUID identity, alias editing, browser persistence, JSON backup and explicit replacement preview. Imports normalize assurance to local-self-declared. No authentication, attribution of prior events, server or cross-device synchronization. Existing navigation preserved.
