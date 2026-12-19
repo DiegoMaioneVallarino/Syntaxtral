@@ -106,3 +106,6 @@ Session activity milestones in existing Profile: mission scope, planned instrume
 
 ## v0.35 — Proof Corpus Selection
 Ten provisional cases across ten areas. Lab panel registers animation and revision references, optional Lean reference and notes; exports versioned JSON. No source availability, proof validity or alignment is inferred. H1 remains unmeasured. Session only. Next: confirm actual Math Explainer assets and establish reproducible Lean baseline.
+
+## v0.36 — Lean Formal Baseline
+Ten draft Lean sources, two explicitly partial models (Pythagoras algebraic reduction and finite weighted partition). Local runner records exact source hashes, Lean version, toolchain, Lake manifest, diagnostics and axiom output. Run `node scripts/check-baseline.mjs "PATH_TO_MATHLIB_PROJECT"` from repository root with Mathlib already installed. Preserve report, source files and exact dependency checkout; report is not a signed certificate. No Lean executable in build environment; all drafts remain unverified. No animation correspondence inferred. Existing corpus panel extended without navigation changes.
