@@ -76,3 +76,6 @@ Four scale-dependent representations: territory, points, names, selected source 
 
 ## v0.25 — Visual Mission Builder
 Atlas selection or single declaration becomes a mission scope. Visual instrument cards configure an ordered plan; queued missions snapshot source and provenance. Local session only; no agent execution or formal verification. Scope illustration capped at 120 dots, full scope retained. Browser validation pending.
+
+## v0.26 — Agent Execution
+Local deterministic instrument runner; pause/cancel between steps, progress, candidate findings and trace. Runs live in mounted mission panels; navigation discards execution state. No LLM or formal verification. Engine tests and TSX syntax checked; browser/build pending.
