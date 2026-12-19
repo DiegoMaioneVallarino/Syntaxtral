@@ -142,3 +142,6 @@ Exact UTF-8 textual content and declared source metadata are SHA-256 hashed sepa
 
 ## v0.47 — Versioned Source Registry
 Session registry of v0.46 identities, explicit parent links within the same locator, branching, conflict rejection, lineage inspection and validated JSON roundtrip. Parent links are declared provenance, not formal derivations. Import replaces the session registry; export before leaving. H1 remains unevaluated.
+
+## v0.48 — Proof IR Foundation
+Experimental checkpoint IR from exact baseline trace sources. Recomputes both source hashes, retains original report and distinguishes missing captures from observed messages. Edges encode report order only, not logical dependencies. Import reconstructs derived fields. Session-only; no expression AST, kernel validation or authenticated provenance. H1 remains unevaluated.

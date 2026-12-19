@@ -1,0 +1,11 @@
+import {useState} from 'react'
+import {buildProofIR,readProofIR} from './proofIR'
+import type {ProofIR} from './proofIR'
+import {parseTrace} from './trace'
+import type {CandidateId} from './corpus'
+export function ProofIRPanel({id}:{id:CandidateId}){
+ const [ir,I]=useState<ProofIR|null>(null),[error,E]=useState(''),[selected,S]=useState(0)
+ const active=ir?.nodes[selected]
+ function save(){if(!ir)return;const url=URL.createObjectURL(new Blob([JSON.stringify(ir,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=`proof-ir-${id}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+ return <section><h3>Proof IR · representación intermedia experimental</h3><p>Importa una traza Lean o un paquete IR. Los enlaces representan orden de registro, no inferencia lógica.</p><input type="file" accept=".json,application/json" onChange={async e=>{const f=e.target.files?.[0];if(!f)return;try{if(f.size>32*1024*1024)throw Error('Archivo demasiado grande');const raw=await f.text();const parsed=JSON.parse(raw);const next=parsed.schema==='godels-eye/proof-ir/1'?await readProofIR(parsed):await buildProofIR(parseTrace(raw),id);if(next.report.results[0].id!==id)throw Error('Caso incompatible');I(next);S(0);E('')}catch(err){I(null);E(String(err))}}}/>{error&&<p role="alert">{error}</p>}{ir&&<><p>{ir.source.source.locator} · {ir.nodes.length} checkpoints · {ir.edges.length} enlaces de orden</p><p>{ir.execution} · Validez no verificada</p><div className="corpus-grid">{ir.nodes.map((n,i)=><button key={n.id} aria-pressed={selected===i} onClick={()=>S(i)}><strong>{i+1} · L{n.line}</strong><small>{n.capture}</small></button>)}</div>{active&&<><pre style={{whiteSpace:'pre-wrap'}}>{active.messages.join('\n\n')||'Captura ausente'}</pre><button className="outline" disabled={selected===0} onClick={()=>S(selected-1)}>Anterior</button><button className="outline" disabled={selected===ir.nodes.length-1} onClick={()=>S(selected+1)}>Siguiente</button></>}<details><summary>Fuente original</summary><pre style={{whiteSpace:'pre-wrap'}}>{ir.source.source.content}</pre></details><button className="outline" onClick={save}>Exportar Proof IR</button></>}</section>
+}
