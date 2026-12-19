@@ -136,3 +136,6 @@ Aggregates two blinded annotation exports per corpus case, validates snapshots, 
 
 ## v0.45 — Mathematical Evidence Protocol
 Provisional versioned envelope for H1 observations. Revalidates pairs and recomputes metrics on import; independent assessment dimensions are conservative defaults, never imported claims. Session-only inspector and JSON roundtrip. No general Proof IR, authenticated provenance or scientific gate validation. H1 experiment remains pending; protocol subject to revision after real data.
+
+## v0.46 — Mathematical Object Identity
+Exact UTF-8 textual content and declared source metadata are SHA-256 hashed separately. Import recomputes both hashes. No normalization, formal equivalence, authenticity or binary media hashing. Two recent snapshots per selected corpus case, session only. Existing navigation preserved.
