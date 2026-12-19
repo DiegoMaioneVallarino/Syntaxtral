@@ -58,3 +58,6 @@ Reversible graph projection for fixture fragments; preserves boundary edges and 
 
 ## v0.19 — Structural Unification
 Restricted ordered addition inequality anti-unification, paired substitutions, source-specific syntactic equalities and contextual candidate preview. No proof synthesis, formal typing, persistence or browser validation.
+
+## v0.20 — Mathematical Library Index
+Multi-file lexical indexing, source offsets, operator fingerprints, filters, pagination and opening declarations in Mesa. Session-only; no Lean verification or Mathlib corpus bundled.
