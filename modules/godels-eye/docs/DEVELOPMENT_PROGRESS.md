@@ -139,3 +139,6 @@ Provisional versioned envelope for H1 observations. Revalidates pairs and recomp
 
 ## v0.46 — Mathematical Object Identity
 Exact UTF-8 textual content and declared source metadata are SHA-256 hashed separately. Import recomputes both hashes. No normalization, formal equivalence, authenticity or binary media hashing. Two recent snapshots per selected corpus case, session only. Existing navigation preserved.
+
+## v0.47 — Versioned Source Registry
+Session registry of v0.46 identities, explicit parent links within the same locator, branching, conflict rejection, lineage inspection and validated JSON roundtrip. Parent links are declared provenance, not formal derivations. Import replaces the session registry; export before leaving. H1 remains unevaluated.
