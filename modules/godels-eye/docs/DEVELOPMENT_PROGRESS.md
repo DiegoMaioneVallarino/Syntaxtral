@@ -187,3 +187,6 @@ Local persistent registry, four mission families, explicit question/scope/criter
 
 ## v0.62 — Formalization Missions
 Local draft linking open scientific mission, declared author, baseline snapshot and editable Lean candidate. JSON inspection and Lean export; no execution, equivalence check or persistence of drafts.
+
+## v0.63 — Correspondence Missions
+Local candidate packages with two distinct baseline sources, relation category, mapping, limits, declared author and mission snapshot. Import reconstructs sources and unverified status. Session only; no automatic discovery or Lean verification.
