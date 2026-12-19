@@ -112,3 +112,6 @@ Ten draft Lean sources, two explicitly partial models (Pythagoras algebraic redu
 
 ## v0.37 — Lean Trace Extraction
 Experimental trace_state checkpoints, local JSON diagnostics runner, source-matched report inspector. No Lean execution in build environment; no complete InfoTree or formal certification.
+
+## v0.38 — Proof Dependency Extraction
+Experimental Lean command reads direct constants from declaration type and value; report importer checks exact source identity. No transitive closure, local hypothesis usage, or authenticated verification. Lean execution pending.
