@@ -109,3 +109,6 @@ Ten provisional cases across ten areas. Lab panel registers animation and revisi
 
 ## v0.36 — Lean Formal Baseline
 Ten draft Lean sources, two explicitly partial models (Pythagoras algebraic reduction and finite weighted partition). Local runner records exact source hashes, Lean version, toolchain, Lake manifest, diagnostics and axiom output. Run `node scripts/check-baseline.mjs "PATH_TO_MATHLIB_PROJECT"` from repository root with Mathlib already installed. Preserve report, source files and exact dependency checkout; report is not a signed certificate. No Lean executable in build environment; all drafts remain unverified. No animation correspondence inferred. Existing corpus panel extended without navigation changes.
+
+## v0.37 — Lean Trace Extraction
+Experimental trace_state checkpoints, local JSON diagnostics runner, source-matched report inspector. No Lean execution in build environment; no complete InfoTree or formal certification.
