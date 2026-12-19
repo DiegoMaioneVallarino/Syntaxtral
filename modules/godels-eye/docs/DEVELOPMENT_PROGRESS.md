@@ -36,3 +36,6 @@ Local persistent fixture branches, parent references, original source snapshots,
 
 ## v0.12 — Encajar
 Fixture-only candidate matching, pointer drag preview, keyboard alternative, reversible placement and trace. Exact fixture goal comparison is not Lean unification; no formal verification or branch repair. Browser testing pending.
+
+## v0.13 — Proof Repair
+Branch-local repair preview reuses Fit with removed hypotheses excluded. Missing premises remain open; no formal verification or source rewrite. Placement is temporary and resets when switching branches. Original branch and source remain unchanged.
