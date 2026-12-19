@@ -24,3 +24,6 @@ Adds a per-card source/structure wipe with pointer capture, keyboard arrows/Home
 
 ## v0.08 — Tensar
 - Hold 300 ms, pull hypothesis, illuminate direct fixture uses, release/cancel to restore. Keyboard alternative and trace integration. No formal dependency extraction or proof mutation.
+
+## v0.09 — Dependency Fields
+Extends Tensar with a directed fixture graph, individual occurrence nodes, cycle-safe shortest-distance traversal, direct/full field modes and distinct dashed transitive illumination. Scope is intra-fragment only; no inferred cross-theorem links or formal extraction. Existing gesture and trail preserved.
