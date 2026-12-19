@@ -145,3 +145,6 @@ Session registry of v0.46 identities, explicit parent links within the same loca
 
 ## v0.48 — Proof IR Foundation
 Experimental checkpoint IR from exact baseline trace sources. Recomputes both source hashes, retains original report and distinguishes missing captures from observed messages. Edges encode report order only, not logical dependencies. Import reconstructs derived fields. Session-only; no expression AST, kernel validation or authenticated provenance. H1 remains unevaluated.
+
+## v0.49 — Expression & Type Representation
+Experimental standalone syntax parser, scoped binder indices, declared type tree, JSON reconstruction and inspector. No Lean elaboration, inference, or automatic checkpoint extraction.
