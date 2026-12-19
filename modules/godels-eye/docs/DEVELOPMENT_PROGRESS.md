@@ -79,3 +79,6 @@ Atlas selection or single declaration becomes a mission scope. Visual instrument
 
 ## v0.26 — Agent Execution
 Local deterministic instrument runner; pause/cancel between steps, progress, candidate findings and trace. Runs live in mounted mission panels; navigation discards execution state. No LLM or formal verification. Engine tests and TSX syntax checked; browser/build pending.
+
+## v0.27 — Discovery Inspector
+Paginated candidate findings, evidence recovery from mission snapshots, original source preview and reversible human interest classification with trace. Review state is session-only and resets on rerun/unmount; no formal verification or cross-mission comparison. Pure engine tests and TSX syntax checked; full build/browser pending.
