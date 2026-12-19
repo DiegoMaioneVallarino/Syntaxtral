@@ -6,3 +6,9 @@ Preserves v0.01 shell and navigation. Adds typed fixture entities, selectable gl
 - Shift rectangle selection, Shift header toggles, multi-fragment drag and visual groups.
 - Existing shell and grammar retained. Groups are spatial only, not mathematical assertions.
 - Reference data only. Browser interaction and full build require local validation.
+
+## v0.04 — Advanced Fragment Cards
+- Independent compact, source and structure views per card.
+- Source token selection linked to existing entity IDs and inspector; hover highlights matching occurrences.
+- Manual context/application/conclusion diagrams for three fixtures, explicitly unverified.
+- Existing canvas and navigation retained. No new dependencies. No Lean execution yet.
