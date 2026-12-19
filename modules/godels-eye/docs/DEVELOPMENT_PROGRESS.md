@@ -148,3 +148,6 @@ Experimental checkpoint IR from exact baseline trace sources. Recomputes both so
 
 ## v0.49 — Expression & Type Representation
 Experimental standalone syntax parser, scoped binder indices, declared type tree, JSON reconstruction and inspector. No Lean elaboration, inference, or automatic checkpoint extraction.
+
+## v0.50 — Proof State Model
+Manual local contexts and goal snapshots, experimental expression parsing, documentary A/B differences, validated JSON reconstruction. No Lean extraction, scope resolution across local declarations, type checking or inference validation. Session only.
