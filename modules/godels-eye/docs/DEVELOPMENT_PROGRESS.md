@@ -94,3 +94,6 @@ Session-local explorer dashboard derived from queued mission snapshots and actua
 
 ## v0.31 — Public Missions
 Local publication board, immutable scope copies, withdrawal and independent adoption with provenance. No networking or persistence. Engine and TSX syntax tested; browser build pending.
+
+## v0.32 — Zones of Value
+Session-local latest evidence per mission, deduplicated lexical patterns, reversible interest overlay in Atlas, source snapshot matching. No formal scoring or persistent history. Engine tests and TSX syntax checked; full build/browser pending.
