@@ -103,3 +103,6 @@ Local documented review records with source snapshots, rationale, verdict and JS
 
 ## v0.34 — Researcher Progression
 Session activity milestones in existing Profile: mission scope, planned instrument diversity, trace and documented review event. UTC active days and logged areas. No XP, ranking, skill assessment or scientific certification. H1–H7 remain unevaluated. Next: v0.35 Proof Corpus Selection, experimental roadmap v0.35–0.124.
+
+## v0.35 — Proof Corpus Selection
+Ten provisional cases across ten areas. Lab panel registers animation and revision references, optional Lean reference and notes; exports versioned JSON. No source availability, proof validity or alignment is inferred. H1 remains unmeasured. Session only. Next: confirm actual Math Explainer assets and establish reproducible Lean baseline.
