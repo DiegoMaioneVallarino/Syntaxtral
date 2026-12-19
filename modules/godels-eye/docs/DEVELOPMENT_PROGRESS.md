@@ -130,3 +130,6 @@ Exportación de fuente sin anclajes, anotaciones locales por identificador decla
 
 ## v0.43 — Preliminary Structural Comparison
 - Pairwise direct constant comparison, Jaccard, corpus frequency, reversible explicit exclusions and JSON export. No structural equivalence or H3 claim. Lean/browser validation pending.
+
+## v0.44 — H1 Experimental Report
+Aggregates two blinded annotation exports per corpus case, validates snapshots, reports exact non-intuition agreement among non-presentation segments and reverse checkpoint coverage. Missing annotations remain in denominator. Requires all ten cases with paired eligible segments and successful declared traces before threshold proxy is classified. Scientific verdict remains unevaluated; no real corpus data or authenticated reviewers. Session-only, export includes evidence. No navigation redesign.
