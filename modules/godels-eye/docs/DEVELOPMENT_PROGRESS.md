@@ -154,3 +154,6 @@ Manual local contexts and goal snapshots, experimental expression parsing, docum
 
 ## v0.51 — Inference Representation
 Manual candidate transitions between validated documentary proof-state snapshots. Explicit input/output goal references, operation label, arguments, justification, derived delta, JSON reconstruction. No tactic execution or formal validation; session only.
+
+## v0.52 — Typed Dependency Hypergraph
+Experimental goal vertices and declared transition hyperedges; exact snapshot deduplication, conjunctive reachability simulation, validated JSON reconstruction. No logical dependency extraction or formal verification. Session only.
