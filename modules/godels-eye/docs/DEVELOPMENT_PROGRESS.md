@@ -181,3 +181,6 @@ Local declared contributions, author snapshot, reference, persistent merge with 
 
 ## v0.60 — Community Synchronization
 Intercambio documental versionado de registros completos, previsualización de novedades y duplicados, rechazo de conflictos, confirmación explícita y relectura antes de incorporar. Conserva autores declarados y no eleva confianza. Actualización de vista ante cambios de almacenamiento en otras pestañas. No hay servidor, autenticación, transacciones concurrentes ni sincronización de Mesa. Exportar puede revelar referencias y alias de terceros; revisar antes de compartir.
+
+## v0.61 — Scientific Mission Registry
+Local persistent registry, four mission families, explicit question/scope/criterion/budget, declared author, reversible archive, JSON exchange with conflict rejection. Separate from executable missions. No authentication, formal verification or remote sync. Existing navigation retained.
