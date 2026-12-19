@@ -39,3 +39,6 @@ Fixture-only candidate matching, pointer drag preview, keyboard alternative, rev
 
 ## v0.13 — Proof Repair
 Branch-local repair preview reuses Fit with removed hypotheses excluded. Missing premises remain open; no formal verification or source rewrite. Placement is temporary and resets when switching branches. Original branch and source remain unchanged.
+
+## v0.14 — Flowfeel User Lab
+Isolated fixture laboratory reusing Sweep, Tension and Fit. Confirmed events timestamped relative to session start; selectable event history and JSON export. Reset remounts the instrument. No pointer replay, parameter calibration, browser benchmarks or user study yet. Branching remains in Mesa. No formal verification implied.
