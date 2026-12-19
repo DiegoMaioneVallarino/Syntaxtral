@@ -160,3 +160,6 @@ Experimental goal vertices and declared transition hyperedges; exact snapshot de
 
 ## v0.53 — Lean Intelligence Adapter
 Combines existing trace and dependency reports with exact declared environment and source hash checks. Preserves original evidence, distinguishes type/value constants, reconstructs derived fields on import. Session only; no Lean execution or authenticated provenance. Six synthetic assertions and strict engine compilation passed; full Vite/browser/Lean tests pending.
+
+## v0.54 — Reproducible Processing Pipeline
+Versioned constant projection from Lean evidence, exact prefix and lens, SHA-256 input/result/recipe identity, local replay with mismatch rejection. Session-only; no Lean execution, independent replication or formal validation. Synthetic tests: seven assertions.
