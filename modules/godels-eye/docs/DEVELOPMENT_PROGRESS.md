@@ -21,3 +21,6 @@ Local .lean import (5 MB), provisional lexical declaration ranges, paginated sou
 
 ## v0.07 — Barrer
 Adds a per-card source/structure wipe with pointer capture, keyboard arrows/Home/End, cancellation and committed gesture trail. Shared fixture entity IDs highlight in both directions. Existing imported fragments remain source-only; no invented semantic extraction. No new dependencies. Browser and full build not validated.
+
+## v0.08 — Tensar
+- Hold 300 ms, pull hypothesis, illuminate direct fixture uses, release/cancel to restore. Keyboard alternative and trace integration. No formal dependency extraction or proof mutation.
