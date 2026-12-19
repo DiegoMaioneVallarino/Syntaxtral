@@ -166,3 +166,6 @@ Versioned constant projection from Lean evidence, exact prefix and lens, SHA-256
 
 ## v0.55 Math Explainer Bridge
 Integración documental de correspondencias v0.40 y paquetes Lean v0.53; exige coincidencia exacta de traza, reconstruye enlaces segmento-checkpoint y conserva segmentos sin anclaje. No verifica identidad del archivo audiovisual, no ejecuta Math Explainer ni Lean. Datos de sesión exportables; H1 pendiente.
+
+## v0.56 — Proof IR Validation Gate
+Auditoría por caso de paquetes Lean, reproducción opcional y puente perceptivo. Reconstruye evidencia, exige coincidencia exacta y conserva estados pendientes. No evalúa los 50 casos externos ni certifica validez formal. Datos de sesión, exportación JSON.
