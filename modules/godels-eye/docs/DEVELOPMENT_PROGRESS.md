@@ -15,3 +15,6 @@ Preserves v0.01 shell and navigation. Adds typed fixture entities, selectable gl
 
 ## v0.05 — Lean Bridge (initial)
 Preserves v0.04. Local read-only HTTP bridge invokes Lake for version and a fixed Mathlib proof. Flowfeel Lab exposes actual compiler output, including trace_state and #print axioms. No general extraction, semantic dependency graph, or automatic card import yet. Requires existing Mathlib project and copying scripts/GodelsEyeBridge.lean to its root. Run node scripts/lean-bridge.mjs "PATH_TO_MATHLIB_PROJECT" from Vite project. No Lean installed in build environment; end-to-end validation pending.
+
+## v0.06 — Proof Cartography
+Local .lean import (5 MB), provisional lexical declaration ranges, paginated source, selection, session-only review marks, and source-only fragments in Mesa. No semantic extraction or verification; range boundaries are approximate. Original file unchanged.
