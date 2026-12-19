@@ -133,3 +133,6 @@ Exportación de fuente sin anclajes, anotaciones locales por identificador decla
 
 ## v0.44 — H1 Experimental Report
 Aggregates two blinded annotation exports per corpus case, validates snapshots, reports exact non-intuition agreement among non-presentation segments and reverse checkpoint coverage. Missing annotations remain in denominator. Requires all ten cases with paired eligible segments and successful declared traces before threshold proxy is classified. Scientific verdict remains unevaluated; no real corpus data or authenticated reviewers. Session-only, export includes evidence. No navigation redesign.
+
+## v0.45 — Mathematical Evidence Protocol
+Provisional versioned envelope for H1 observations. Revalidates pairs and recomputes metrics on import; independent assessment dimensions are conservative defaults, never imported claims. Session-only inspector and JSON roundtrip. No general Proof IR, authenticated provenance or scientific gate validation. H1 experiment remains pending; protocol subject to revision after real data.

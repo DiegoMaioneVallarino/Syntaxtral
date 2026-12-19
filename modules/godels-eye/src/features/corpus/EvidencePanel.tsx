@@ -1,0 +1,8 @@
+import {useState} from 'react'
+import {readH1,readPacket} from './evidenceProtocol'
+import type {EvidencePacket} from './evidenceProtocol'
+export function EvidencePanel(){
+ const [packet,P]=useState<EvidencePacket|null>(null),[error,E]=useState('')
+ function save(){if(!packet)return;const u=URL.createObjectURL(new Blob([JSON.stringify(packet,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='evidence-packet.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+ return <section className="corpus-detail"><label>ETAPA II / PROTOCOLO 1</label><h3>Inspector de evidencia</h3><p>Importa un informe H1 o un paquete de evidencia. Se reconstruyen las métricas desde las anotaciones originales; no se aceptan veredictos declarados como prueba.</p><input aria-label="Importar evidencia JSON" type="file" accept=".json" onChange={async e=>{const f=e.target.files?.[0];if(!f)return;try{const raw=await f.text();P(JSON.parse(raw).schema==='godels-eye/evidence/1'?readPacket(raw):readH1(raw));E('')}catch(err){E(String(err))}}}/>{error&&<p role="alert">{error} · El paquete anterior no cambia.</p>}{packet&&<><div className="corpus-grid">{Object.entries(packet.assessment).map(([k,v])=><div key={k}><strong>{k}</strong><p>{v}</p></div>)}</div><p>{packet.payload.complete}/10 casos completos · {packet.payload.coverage===null?'Sin datos':(packet.payload.coverage*100).toFixed(1)+'% de acuerdo anclado'} · {packet.payload.proxy}</p><button onClick={save}>Exportar paquete versionado</button><button onClick={()=>P(null)}>Retirar paquete</button></>}<small>Proveniencia declarada, sin autenticación. Datos de sesión. H1 sin veredicto científico.</small></section>
+}
