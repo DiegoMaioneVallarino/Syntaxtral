@@ -280,3 +280,6 @@ Registers one provisional interpretation per detected motif type, reconstructs c
 
 ## v0.93 — Anti-Unification Engine
 Restricted first-order syntactic anti-unification of Expression IR without binders. Ordered disagreement pairs share metavariables; original expressions and substitutions exported, recomputed on import. No type checking, algebraic normalization or formal validity. Session only.
+
+## v0.94 — Cross-Domain Correspondences
+Importa alineaciones, conserva unidades originales, registra interpretaciones y condiciones de coincidencias conocidas entre dominios del corpus. Exportación reconstruida; sin validación formal ni evaluación H3.
