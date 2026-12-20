@@ -220,3 +220,6 @@ Manual open observations anchored to imported correspondence snapshots; one obse
 
 ## v0.73 Operational Segmentation
 Manual nested temporal units over v0.72 observations. Strict containment, nonoverlapping siblings, subtree removal, JSON roundtrip. No formal inference extraction; session only.
+
+## v0.74 — Observation Comparison
+Pairwise source-linked operational unit inspection, lexical Jaccard and manual correspondence with explicit limits. Session only; no semantic equivalence or automatic clustering.
