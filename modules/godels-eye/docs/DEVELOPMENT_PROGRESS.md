@@ -214,3 +214,6 @@ Local descriptive profiles from reconstructed attribution graphs. Unique submiss
 
 ## v0.71 — Collective Research Pilot
 Local H7 protocol and three-arm descriptive session registry; candidate evidence reconstruction, declared budgets, export/restore. No causal inference or formal verification.
+
+## v0.72 — Primitive Observation Corpus
+Manual open observations anchored to imported correspondence snapshots; one observation per segment, conditions and limits, JSON roundtrip. No taxonomy, formal verification or H2 measurement. Session only.
