@@ -250,3 +250,6 @@ Independent shear fixture with stable vertex IDs, reversible scrub and numerical
 
 ## v0.83 Interactive Mathematical Instruments
 Two independent analytic demonstrators: rotation versus linear path with norm inspection, and ellipse scaling with optional area constraint. Pointer scrubbing and keyboard-accessible range controls; reset. Local numerical evaluation only, no formal certification or Math Explainer integration.
+
+## v0.84 — Discover Mode
+Two predefined counting exercises, visual exploration, candidate rules, bounded exact contrast, counterexamples, optional hint, self-authored justification and session JSON export. No general proof checking, learning assessment or Math Explainer integration. Existing navigation retained.

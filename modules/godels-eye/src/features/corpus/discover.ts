@@ -1,0 +1,6 @@
+export const cases=[{id:'odd',title:'Cuadrados crecientes',question:'¿Qué cantidad se añade al pasar de un cuadrado de lado n a uno de lado n+1?',hint:'Cuenta la fila y la columna nuevas sin duplicar la esquina.',answer:'2n+1'},{id:'triangle',title:'Números triangulares',question:'¿Qué cantidad se añade al pasar de n filas a n+1 filas?',hint:'La fila nueva contiene n+1 puntos.',answer:'n+1'}] as const
+export type CaseId=typeof cases[number]['id']
+export function sample(id:CaseId,n:number){if(!cases.some(c=>c.id===id)||!Number.isInteger(n)||n<1||n>12)throw Error('Muestra fuera del dominio');const count=(k:number)=>id==='odd'?k*k:k*(k+1)/2;return {n,before:count(n),after:count(n+1),difference:count(n+1)-count(n)}}
+export type Rule='n'|'n+1'|'2n'|'2n+1'
+export const rules:Rule[]=['n','n+1','2n','2n+1']
+export function contrast(id:CaseId,rule:Rule,limit:number){if(!rules.includes(rule)||!Number.isInteger(limit)||limit<1||limit>12)throw Error('Contraste inválido');const rows=Array.from({length:limit},(_,i)=>{const s=sample(id,i+1);const predicted=rule==='n'?s.n:rule==='n+1'?s.n+1:rule==='2n'?2*s.n:2*s.n+1;return {...s,predicted,match:predicted===s.difference}});return {rows,counterexample:rows.find(r=>!r.match)??null,limit,formalValidity:'not-verified' as const}}
