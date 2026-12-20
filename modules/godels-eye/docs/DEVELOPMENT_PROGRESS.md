@@ -253,3 +253,6 @@ Two independent analytic demonstrators: rotation versus linear path with norm in
 
 ## v0.84 — Discover Mode
 Two predefined counting exercises, visual exploration, candidate rules, bounded exact contrast, counterexamples, optional hint, self-authored justification and session JSON export. No general proof checking, learning assessment or Math Explainer integration. Existing navigation retained.
+
+## v0.85 — Proof Reconstruction Challenges
+Two fixed rule graphs, premise checks, alternative routes, undo, optional availability hints and JSON export. No Lean certification or learning measurement. Session only.
