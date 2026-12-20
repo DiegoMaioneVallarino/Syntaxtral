@@ -289,3 +289,6 @@ Manual strategy candidates from v0.94 mappings; ordered reversible steps, explic
 
 ## v0.96 — Strategy Transfer
 Importa estrategia v0.95 y documenta transferencia manual a un tercer caso, obligaciones por paso, estados abiertos/plausibles/bloqueados y exportación reconstruible. Sin verificación Lean ni evaluación H5. Cambio de destino reinicia anotaciones.
+
+## v0.97 Mathematical Relevance
+Manual six-dimensional relevance profile over v0.96 transfer packets, explicit reasons and limits, reversible assessments and JSON export. No aggregate score, authenticated review, novelty search or formal validation.
