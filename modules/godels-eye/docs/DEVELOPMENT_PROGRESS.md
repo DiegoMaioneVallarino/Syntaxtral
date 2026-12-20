@@ -238,3 +238,6 @@ Declarative input/output, transformation, intended relation and limits per activ
 
 ## v0.79 Primitive Composition
 Ordered declarative chains, repeatable steps, reorder/remove, textual boundary inspection and preserved proof obligations. No execution or formal compatibility.
+
+## v0.80 — Primitive Coverage Analysis
+Imports v0.76 candidate registry or v0.80 report; reversible subset selection, unique unit coverage, overlap, exclusive contribution and uncovered units. Denominator is the deduplicated leaf units of the imported lexical clustering, not all proof steps. No semantic coverage, independent evaluation or H2 verdict. Session-only; export before leaving.
