@@ -244,3 +244,6 @@ Imports v0.76 candidate registry or v0.80 report; reversible subset selection, u
 
 ## v0.81 — H2 Experimental Gate
 Paired single-label annotations, exact-source discovery exclusion, conservative consensus coverage and Cohen kappa. Threshold proxy: 100 proofs, five declared areas, <=40 selected candidates, >=80% consensus coverage, kappa >=0.6. No scientific verdict, independent review authentication or semantic deduplication. Session only; JSON template and report. No browser or full Vite build tested.
+
+## v0.82 Semantic Animation Engine
+Independent shear fixture with stable vertex IDs, reversible scrub and numerical area measurement. H2 report inspection only; no automatic candidate-to-animation mapping, formal validation or Math Explainer runtime integration. Session only.

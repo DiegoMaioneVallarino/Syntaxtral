@@ -1,0 +1,5 @@
+export type Point={id:string;x:number;y:number;label:string}
+export type Scene={before:Point[];after:Point[]}
+export const shear:Scene={before:[{id:'a',x:80,y:160,label:'A'},{id:'b',x:180,y:160,label:'B'},{id:'c',x:180,y:60,label:'C'},{id:'d',x:80,y:60,label:'D'}],after:[{id:'a',x:80,y:160,label:'A'},{id:'b',x:180,y:160,label:'B'},{id:'c',x:240,y:60,label:'C'},{id:'d',x:140,y:60,label:'D'}]}
+export function frame(scene:Scene,t:number):Point[]{if(!Number.isFinite(t)||t<0||t>1)throw Error('Tiempo inválido');const ids=new Set(scene.before.map(p=>p.id));if(ids.size!==scene.before.length||scene.after.length!==ids.size||new Set(scene.after.map(p=>p.id)).size!==ids.size||scene.after.some(p=>!ids.has(p.id))||[...scene.before,...scene.after].some(p=>!Number.isFinite(p.x)||!Number.isFinite(p.y)))throw Error('Correspondencia inválida');return scene.before.map(p=>{const q=scene.after.find(v=>v.id===p.id)!;return {...p,x:p.x+(q.x-p.x)*t,y:p.y+(q.y-p.y)*t}})}
+export function area(points:Point[]){return Math.abs(points.reduce((s,p,i)=>{const q=points[(i+1)%points.length];return s+p.x*q.y-q.x*p.y},0))/2}
