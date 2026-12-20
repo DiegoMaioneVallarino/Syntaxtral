@@ -247,3 +247,6 @@ Paired single-label annotations, exact-source discovery exclusion, conservative 
 
 ## v0.82 Semantic Animation Engine
 Independent shear fixture with stable vertex IDs, reversible scrub and numerical area measurement. H2 report inspection only; no automatic candidate-to-animation mapping, formal validation or Math Explainer runtime integration. Session only.
+
+## v0.83 Interactive Mathematical Instruments
+Two independent analytic demonstrators: rotation versus linear path with norm inspection, and ellipse scaling with optional area constraint. Pointer scrubbing and keyboard-accessible range controls; reset. Local numerical evaluation only, no formal certification or Math Explainer integration.
