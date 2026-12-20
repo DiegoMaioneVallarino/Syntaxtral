@@ -286,3 +286,6 @@ Importa alineaciones, conserva unidades originales, registra interpretaciones y 
 
 ## v0.95 — Strategy Extraction
 Manual strategy candidates from v0.94 mappings; ordered reversible steps, explicit conditions, invariants, effects and limits. JSON reconstruction retains source evidence. No automated extraction, transfer or formal verification. Session only.
+
+## v0.96 — Strategy Transfer
+Importa estrategia v0.95 y documenta transferencia manual a un tercer caso, obligaciones por paso, estados abiertos/plausibles/bloqueados y exportación reconstruible. Sin verificación Lean ni evaluación H5. Cambio de destino reinicia anotaciones.
