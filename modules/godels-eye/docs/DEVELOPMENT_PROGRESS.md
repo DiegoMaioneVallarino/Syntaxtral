@@ -262,3 +262,6 @@ Import/export of pseudonymous paired pre/post pilot scores, declared groups, dur
 
 ## v0.87 Structural Mining Foundation
 Local lexical index of terminal operational units, source inspection, exact locator duplicate rejection, paginated search and JSON roundtrip. No semantic equivalence or formal verification. Limits: 20 sources, 2000 units.
+
+## v0.88 Operational Fingerprints
+Manual candidate labels on indexed terminal units, temporal sequences, coverage and contiguous n-grams (1–5), gaps break patterns, reproducible JSON. No semantic or formal equivalence.
