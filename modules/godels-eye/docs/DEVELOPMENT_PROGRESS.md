@@ -265,3 +265,6 @@ Local lexical index of terminal operational units, source inspection, exact loca
 
 ## v0.88 Operational Fingerprints
 Manual candidate labels on indexed terminal units, temporal sequences, coverage and contiguous n-grams (1–5), gaps break patterns, reproducible JSON. No semantic or formal equivalence.
+
+## v0.89 — Sequence Alignment
+Global dynamic programming with unit costs, unknown penalty, deterministic traceback, source inspection, paginated columns and JSON reconstruction. Manual labels and temporal order only; no formal equivalence.
