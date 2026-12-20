@@ -268,3 +268,6 @@ Manual candidate labels on indexed terminal units, temporal sequences, coverage 
 
 ## v0.89 — Sequence Alignment
 Global dynamic programming with unit costs, unknown penalty, deterministic traceback, source inspection, paginated columns and JSON reconstruction. Manual labels and temporal order only; no formal equivalence.
+
+## v0.90 Structural Distance
+Reference-relative normalized edit cost and total variation over known labels; coverage explicit, empty comparisons null. Session import/export; no semantic equivalence.
