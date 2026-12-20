@@ -241,3 +241,6 @@ Ordered declarative chains, repeatable steps, reorder/remove, textual boundary i
 
 ## v0.80 — Primitive Coverage Analysis
 Imports v0.76 candidate registry or v0.80 report; reversible subset selection, unique unit coverage, overlap, exclusive contribution and uncovered units. Denominator is the deduplicated leaf units of the imported lexical clustering, not all proof steps. No semantic coverage, independent evaluation or H2 verdict. Session-only; export before leaving.
+
+## v0.81 — H2 Experimental Gate
+Paired single-label annotations, exact-source discovery exclusion, conservative consensus coverage and Cohen kappa. Threshold proxy: 100 proofs, five declared areas, <=40 selected candidates, >=80% consensus coverage, kappa >=0.6. No scientific verdict, independent review authentication or semantic deduplication. Session only; JSON template and report. No browser or full Vite build tested.
