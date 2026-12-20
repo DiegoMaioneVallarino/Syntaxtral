@@ -292,3 +292,8 @@ Importa estrategia v0.95 y documenta transferencia manual a un tercer caso, obli
 
 ## v0.97 Mathematical Relevance
 Manual six-dimensional relevance profile over v0.96 transfer packets, explicit reasons and limits, reversible assessments and JSON export. No aggregate score, authenticated review, novelty search or formal validation.
+
+## v0.98 — Negative Evidence Atlas
+- Import v0.97 relevance or v0.98 atlas, classify declared negative evidence, link to original transfer step or whole experiment, filter, edit, remove and export.
+- Mandatory claim, scope, method/budget, result and limits. Recompute counts from validated records.
+- Session only; no automatic counterexample checking, exhaustive search verification, spatial Atlas integration or scientific verdict.
