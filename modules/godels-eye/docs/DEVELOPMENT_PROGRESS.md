@@ -271,3 +271,6 @@ Global dynamic programming with unit costs, unknown penalty, deterministic trace
 
 ## v0.90 Structural Distance
 Reference-relative normalized edit cost and total variation over known labels; coverage explicit, empty comparisons null. Session import/export; no semantic equivalence.
+
+## v0.91 — Recurring Subgraphs
+Four non-induced directed motifs on pairwise projections of declared hypergraphs. Source provenance, bounded enumeration, import/export. No formal inference or semantic equivalence.
