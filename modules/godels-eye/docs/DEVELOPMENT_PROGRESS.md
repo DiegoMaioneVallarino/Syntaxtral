@@ -277,3 +277,6 @@ Four non-induced directed motifs on pairwise projections of declared hypergraphs
 
 ## v0.92 — Structural Motif Registry
 Registers one provisional interpretation per detected motif type, reconstructs counts from original hypergraphs, supports withdrawal and JSON exchange. Session only; no semantic or formal validation.
+
+## v0.93 — Anti-Unification Engine
+Restricted first-order syntactic anti-unification of Expression IR without binders. Ordered disagreement pairs share metavariables; original expressions and substitutions exported, recomputed on import. No type checking, algebraic normalization or formal validity. Session only.
