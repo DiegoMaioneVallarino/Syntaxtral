@@ -259,3 +259,6 @@ Two fixed rule graphs, premise checks, alternative routes, undo, optional availa
 
 ## v0.86 — H6 Learning Evaluation
 Import/export of pseudonymous paired pre/post pilot scores, declared groups, duration and eligibility (unseen, unaided). Descriptive mean gains and between-group difference. External rubric and assignment required; no causal inference or actual participants. Session only. Stage IV implementation closes; H2/H6 scientific gates remain pending.
+
+## v0.87 Structural Mining Foundation
+Local lexical index of terminal operational units, source inspection, exact locator duplicate rejection, paginated search and JSON roundtrip. No semantic equivalence or formal verification. Limits: 20 sources, 2000 units.
