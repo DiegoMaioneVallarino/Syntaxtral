@@ -274,3 +274,6 @@ Reference-relative normalized edit cost and total variation over known labels; c
 
 ## v0.91 — Recurring Subgraphs
 Four non-induced directed motifs on pairwise projections of declared hypergraphs. Source provenance, bounded enumeration, import/export. No formal inference or semantic equivalence.
+
+## v0.92 — Structural Motif Registry
+Registers one provisional interpretation per detected motif type, reconstructs counts from original hypergraphs, supports withdrawal and JSON exchange. Session only; no semantic or formal validation.
