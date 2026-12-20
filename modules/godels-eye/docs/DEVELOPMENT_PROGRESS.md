@@ -211,3 +211,6 @@ Local session graph of validated submission packages and self-declared typed rel
 
 ## v0.70 Scientific Reputation
 Local descriptive profiles from reconstructed attribution graphs. Unique submissions, contribution categories, external direct reuse, transitive descendants and external author IDs. No ranking, authenticated identity, verified impact or persistent state. Export and recompute on import.
+
+## v0.71 — Collective Research Pilot
+Local H7 protocol and three-arm descriptive session registry; candidate evidence reconstruction, declared budgets, export/restore. No causal inference or formal verification.
