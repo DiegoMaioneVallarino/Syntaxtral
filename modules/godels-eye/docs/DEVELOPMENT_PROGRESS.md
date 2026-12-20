@@ -297,3 +297,6 @@ Manual six-dimensional relevance profile over v0.96 transfer packets, explicit r
 - Import v0.97 relevance or v0.98 atlas, classify declared negative evidence, link to original transfer step or whole experiment, filter, edit, remove and export.
 - Mandatory claim, scope, method/budget, result and limits. Recompute counts from validated records.
 - Session only; no automatic counterexample checking, exhaustive search verification, spatial Atlas integration or scientific verdict.
+
+## v0.99 — H3 Experimental Gate
+Provisional four-criterion review of v0.98 evidence, two declared reviewers, consensus screening, JSON roundtrip. No independent identity verification or scientific verdict.
