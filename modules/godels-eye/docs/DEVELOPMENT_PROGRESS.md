@@ -300,3 +300,6 @@ Manual six-dimensional relevance profile over v0.96 transfer packets, explicit r
 
 ## v0.99 — H3 Experimental Gate
 Provisional four-criterion review of v0.98 evidence, two declared reviewers, consensus screening, JSON roundtrip. No independent identity verification or scientific verdict.
+
+## v0.101-dev — Foundation Recovery (first increment)
+Based on v0.99 supplied archive; v0.100 unavailable. Adds independent TypeScript contracts for projects, extraction sessions, mathematical declarations, provenance, verification and graph geometry. Edges point from prerequisite to dependent. Existing features remain unchanged except version label. Contracts are not runtime validators or a migrated graph engine. No new dependencies. Full Vite build and browser regression remain pending because the supplied archive excludes package.json, tsconfig and installed dependencies.
