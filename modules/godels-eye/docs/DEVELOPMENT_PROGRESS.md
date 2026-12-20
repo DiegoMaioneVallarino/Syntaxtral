@@ -256,3 +256,6 @@ Two predefined counting exercises, visual exploration, candidate rules, bounded 
 
 ## v0.85 — Proof Reconstruction Challenges
 Two fixed rule graphs, premise checks, alternative routes, undo, optional availability hints and JSON export. No Lean certification or learning measurement. Session only.
+
+## v0.86 — H6 Learning Evaluation
+Import/export of pseudonymous paired pre/post pilot scores, declared groups, duration and eligibility (unseen, unaided). Descriptive mean gains and between-group difference. External rubric and assignment required; no causal inference or actual participants. Session only. Stage IV implementation closes; H2/H6 scientific gates remain pending.
