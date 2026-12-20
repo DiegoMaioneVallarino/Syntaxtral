@@ -205,3 +205,6 @@ Experimental CLI: `node scripts/isolated-lean.mjs IMAGE@sha256:DIGEST candidate.
 
 ## v0.68 Evidence Submission
 Local submission packages for formalization, correspondence and explanation. Optional isolated report requires exact formalization source. SHA-256 content identity, independent unverified assessment dimensions. No publication, authentication or persistence.
+
+## v0.69 — Contribution Attribution
+Local session graph of validated submission packages and self-declared typed relations. Rejects duplicate edges and dependency cycles; replication and challenge are not dependency edges. Export/restore JSON. No authentication, proof of priority or formal verification.
