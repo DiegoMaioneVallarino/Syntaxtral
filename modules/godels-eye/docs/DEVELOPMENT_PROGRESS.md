@@ -226,3 +226,6 @@ Pairwise source-linked operational unit inspection, lexical Jaccard and manual c
 
 ## v0.75 — Emergent Operation Clustering
 Lexical Jaccard threshold graph over leaf units, connected components, singleton retention, source snapshots and recomputed import. Up to 20 packets and 300 distinct leaves. Session only; no semantic equivalence or validated primitives. Existing navigation retained.
+
+## v0.76 — Primitive Candidate Registry
+Local candidate registry from reconstructed clustering; explicit hypotheses, conditions, limits, proposed counterexamples and reversible withdrawal. No semantic verification. Export before replacing.
