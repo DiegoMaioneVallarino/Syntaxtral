@@ -235,3 +235,6 @@ Declarative input/output, transformation, intended relation and limits per activ
 
 ## v0.78 — Precondition & Effect Model
 - Source-linked declarative contracts with preconditions, effects, invariants, proof obligations and counterexample notes. Import/export and reversible removal. No executable checks or formal verification. Session only.
+
+## v0.79 Primitive Composition
+Ordered declarative chains, repeatable steps, reorder/remove, textual boundary inspection and preserved proof obligations. No execution or formal compatibility.
