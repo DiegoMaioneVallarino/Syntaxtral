@@ -217,3 +217,6 @@ Local H7 protocol and three-arm descriptive session registry; candidate evidence
 
 ## v0.72 — Primitive Observation Corpus
 Manual open observations anchored to imported correspondence snapshots; one observation per segment, conditions and limits, JSON roundtrip. No taxonomy, formal verification or H2 measurement. Session only.
+
+## v0.73 Operational Segmentation
+Manual nested temporal units over v0.72 observations. Strict containment, nonoverlapping siblings, subtree removal, JSON roundtrip. No formal inference extraction; session only.
