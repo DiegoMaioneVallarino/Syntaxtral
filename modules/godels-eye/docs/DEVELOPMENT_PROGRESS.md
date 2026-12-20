@@ -202,3 +202,6 @@ Manual sequential role orchestration, explicit pause/resume/cancel, external res
 
 ## v0.67 — Isolated Lean Execution
 Experimental CLI: `node scripts/isolated-lean.mjs IMAGE@sha256:DIGEST candidate.lean report.json`. Requires a trusted local Linux Docker image with Lean on PATH, readable toolchain and any required precompiled libraries. No image supplied. No host Lean fallback. Docker is not a complete security boundary; use a disposable VM for hostile code. No network, read-only root and source mount, nonroot, dropped capabilities, CPU/memory/PID limits, 30s timeout and output cap. Cleanup best effort. Imported reports are untrusted, source hash checked, no formal validity granted: exit zero does not exclude sorry, axioms or metaprogramming. No Docker/Lean available for integration testing. UI uses existing Missions layout.
+
+## v0.68 Evidence Submission
+Local submission packages for formalization, correspondence and explanation. Optional isolated report requires exact formalization source. SHA-256 content identity, independent unverified assessment dimensions. No publication, authentication or persistence.
