@@ -205,3 +205,33 @@ Experimental CLI: `node scripts/isolated-lean.mjs IMAGE@sha256:DIGEST candidate.
 
 ## v0.68 Evidence Submission
 Local submission packages for formalization, correspondence and explanation. Optional isolated report requires exact formalization source. SHA-256 content identity, independent unverified assessment dimensions. No publication, authentication or persistence.
+
+## v0.69 — Contribution Attribution
+Local session graph of validated submission packages and self-declared typed relations. Rejects duplicate edges and dependency cycles; replication and challenge are not dependency edges. Export/restore JSON. No authentication, proof of priority or formal verification.
+
+## v0.70 Scientific Reputation
+Local descriptive profiles from reconstructed attribution graphs. Unique submissions, contribution categories, external direct reuse, transitive descendants and external author IDs. No ranking, authenticated identity, verified impact or persistent state. Export and recompute on import.
+
+## v0.71 — Collective Research Pilot
+Local H7 protocol and three-arm descriptive session registry; candidate evidence reconstruction, declared budgets, export/restore. No causal inference or formal verification.
+
+## v0.72 — Primitive Observation Corpus
+Manual open observations anchored to imported correspondence snapshots; one observation per segment, conditions and limits, JSON roundtrip. No taxonomy, formal verification or H2 measurement. Session only.
+
+## v0.73 Operational Segmentation
+Manual nested temporal units over v0.72 observations. Strict containment, nonoverlapping siblings, subtree removal, JSON roundtrip. No formal inference extraction; session only.
+
+## v0.74 — Observation Comparison
+Pairwise source-linked operational unit inspection, lexical Jaccard and manual correspondence with explicit limits. Session only; no semantic equivalence or automatic clustering.
+
+## v0.75 — Emergent Operation Clustering
+Lexical Jaccard threshold graph over leaf units, connected components, singleton retention, source snapshots and recomputed import. Up to 20 packets and 300 distinct leaves. Session only; no semantic equivalence or validated primitives. Existing navigation retained.
+
+## v0.76 — Primitive Candidate Registry
+Local candidate registry from reconstructed clustering; explicit hypotheses, conditions, limits, proposed counterexamples and reversible withdrawal. No semantic verification. Export before replacing.
+
+## v0.77 — Operational Semantics
+Declarative input/output, transformation, intended relation and limits per active candidate; reconstructs source registry on import. Session only, JSON export. No executable semantics or formal validation.
+
+## v0.78 — Precondition & Effect Model
+- Source-linked declarative contracts with preconditions, effects, invariants, proof obligations and counterexample notes. Import/export and reversible removal. No executable checks or formal verification. Session only.
