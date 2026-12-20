@@ -208,3 +208,6 @@ Local submission packages for formalization, correspondence and explanation. Opt
 
 ## v0.69 — Contribution Attribution
 Local session graph of validated submission packages and self-declared typed relations. Rejects duplicate edges and dependency cycles; replication and challenge are not dependency edges. Export/restore JSON. No authentication, proof of priority or formal verification.
+
+## v0.70 Scientific Reputation
+Local descriptive profiles from reconstructed attribution graphs. Unique submissions, contribution categories, external direct reuse, transitive descendants and external author IDs. No ranking, authenticated identity, verified impact or persistent state. Export and recompute on import.
