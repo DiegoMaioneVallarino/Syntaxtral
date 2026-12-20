@@ -283,3 +283,6 @@ Restricted first-order syntactic anti-unification of Expression IR without binde
 
 ## v0.94 — Cross-Domain Correspondences
 Importa alineaciones, conserva unidades originales, registra interpretaciones y condiciones de coincidencias conocidas entre dominios del corpus. Exportación reconstruida; sin validación formal ni evaluación H3.
+
+## v0.95 — Strategy Extraction
+Manual strategy candidates from v0.94 mappings; ordered reversible steps, explicit conditions, invariants, effects and limits. JSON reconstruction retains source evidence. No automated extraction, transfer or formal verification. Session only.
